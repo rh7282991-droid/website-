@@ -1,0 +1,12 @@
+{
+  "buildCommand": "python3 build.py",
+  "outputDirectory": ".",
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)\\.(css|js|png|jpg|jpeg|webp|svg|gif)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600" }]
+    }
+  ]
+}
